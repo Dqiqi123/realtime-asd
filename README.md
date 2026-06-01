@@ -99,3 +99,4 @@ valuable. See [`CONTRIBUTING.md`](CONTRIBUTING.md) and
 ## License
 
 MIT License.
+
